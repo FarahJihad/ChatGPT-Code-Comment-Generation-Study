@@ -1,11 +1,20 @@
 # Study Demonstration
 
-This demonstration video illustrates the experimental procedure used to generate descriptive comments for Java code using ChatGPT.
+## Overview
 
-The video demonstrates the submission of a Java code sample, the use of the standardized prompt, and the generation of descriptive comments.
+This recorded demonstration illustrates the experimental procedure used to generate descriptive comments for Java source code using ChatGPT.
+
+## Demonstration Procedure
+
+- Prepare the Java code sample.
+- Start a new ChatGPT conversation.
+- Apply the standardized prompt and selected model settings.
+- Generate descriptive comments for the Java code.
+- Verify that the original executable code remains unchanged.
+- Save the generated output.
 
 ## Demonstration Video
 
-[Watch the Study Demonstration](./Study_Demonstration.mp4)
+The recorded demonstration is available through GitHub Releases.
 
-The demonstration is provided for documentation and reproducibility purposes. It does not replace the original experimental outputs used in the evaluation.
+[Download Study Demonstration Video](https://github.com/FarahJihad/ChatGPT-Code-Comment-Generation-Study/releases/download/v1.0.0/Study_Demonstration.mp4)
