@@ -45,6 +45,13 @@ This repository contains the research materials, experimental methodology, evalu
 | Completeness | 4.29/5 |
 | Overall Average | 4.30/5 |
 
+
+## Study Demonstration
+
+A recorded demonstration of the experimental procedure is available, illustrating the generation of descriptive comments for Java code using the standardized prompt and selected model settings.
+
+[Download Study Demonstration Video](https://github.com/FarahJihad/ChatGPT-Code-Comment-Generation-Study/releases/download/v1.0.0/Study_Demonstration.mp4)
+
 ## Conclusion
 
 The findings indicate that ChatGPT demonstrates good performance in generating descriptive comments for Java code. Accuracy achieved the highest average score, while clarity showed the greatest opportunity for improvement.
